@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: code-challenge
+  profiles:
+    default: inmem
+  r2dbc:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
